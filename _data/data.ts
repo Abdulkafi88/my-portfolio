@@ -57,12 +57,12 @@ export const projects = [
   name: "JobSync",
   slug: "ai-resume-analyzer",
   show: "Built with React and Tailwind, provides an AI-powered platform where users can analyze their resume against job descriptions to get match scores, skill gaps, and personalized recommendations",
-  desc: "AI Job Description Analyzer is a smart web application that helps job seekers optimize their resumes using Google Gemini 2.5 Flash AI. Users paste a job description and their resume (or upload a PDF), then receive instant analysis including match scores, key skills identification, missing keywords, and actionable improvement suggestions. Built with React.js, TypeScript, Tailwind CSS, and Lovable Cloud (Supabase) for serverless AI processing.",
+  desc: "JobSync shows job seekers how well their resume fits a specific job. Paste a job description, add your resume as text or a PDF, and get a match score, key skills, missing keywords, and clear suggestions for improving it. Built with React.js, TypeScript, Tailwind CSS, and Supabase.",
   lang: [
     "React.js",
     "TypeScript",
     "Tailwind CSS",
-    "Google Gemini AI",
+    "Groq AI (GPT-OSS 120B)",
     "Supabase Edge Functions",
     "PDF.js",
     "Vite",
@@ -71,8 +71,8 @@ export const projects = [
   img: "JobSync.png",
   link: "https://abdulkafi88.github.io/JobSync/", 
   git: "https://github.com/Abdulkafi88/JobSync", 
-  problem: "Job seekers struggle to tailor their resumes to specific job descriptions and often miss critical keywords that applicant tracking systems (ATS) look for, leading to missed opportunities.",
-  solution: "I built this AI-powered analyzer to instantly evaluate resumes against job descriptions using Google Gemini 2.5 Flash LLM. It provides a match score, identifies key skills, highlights missing keywords, and offers personalized improvement suggestions—helping users optimize their applications and increase their chances of getting interviews."
+  problem: "Many people send the same resume to every job. They often leave out keywords the employer is looking for, and they don't find out what was missing.",
+  solution: "I built JobSync to compare a resume with a job description before you apply. A Supabase Edge Function sends both to the GPT-OSS 120B model on Groq, then the app shows your score, what's missing, and what to fix. The API key stays on the server, so it's never exposed in the browser."
 }
   
 ];
